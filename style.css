@@ -292,3 +292,9 @@ body.focus * { animation: none !important; }
   background: #12152a; color: #f7e08b; border: 2px solid #e6c15a;
 }
 #score { display: none !important; }
+.logo {
+  width: 130px; height: 130px; border-radius: 50%;
+  display: flex; justify-content: center; align-items: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 85px; margin-bottom: 18px;
+}
